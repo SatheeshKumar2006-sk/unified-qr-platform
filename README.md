@@ -302,3 +302,285 @@ Download / Delete QR
 # 📸 Application Screens
 
 The following screenshots demonstrate the major modules of the application.
+---
+
+# 📸 Application Screenshots
+
+The following screenshots showcase the major functionalities of the Unified QR Platform.
+
+## 🏠 Home Page
+
+The landing page introduces the Unified QR Platform with a clean and modern interface, highlighting key features such as Static QR, Dynamic QR, and Analytics.
+
+![Home](./screenshots/home.png)
+
+---
+
+## 🔐 Login
+
+Secure login page powered by Supabase Authentication.
+
+![Login](./screenshots/login.png)
+
+---
+
+## 📝 Create Account
+
+New users can create an account using email and password authentication.
+
+![Signup](./screenshots/signup.png)
+
+---
+
+## 📊 Dashboard
+
+The dashboard provides a quick overview of QR statistics and allows users to navigate to all major modules.
+
+Features shown:
+
+- Total QR Codes
+- Active QR Codes
+- Account Status
+- Quick Navigation
+
+![Dashboard](./screenshots/dashboard.png)
+
+---
+
+## ⚡ Generate QR Code
+
+Users can generate QR Codes by entering any URL or text.
+
+Features:
+
+- QR Generation
+- QR Preview
+- Save QR
+- Download QR
+
+![Generate QR](./screenshots/generate-qr.png)
+
+---
+
+## ✅ Generated QR Code
+
+After generation, users can instantly preview and download the QR Code.
+
+![Generated QR](./screenshots/generated-qr.png)
+
+---
+
+## 📂 My QR Codes
+
+Displays all saved QR Codes.
+
+Users can:
+
+- View QR
+- Search QR
+- Download QR
+- Delete QR
+
+![My QR](./screenshots/my-qr.png)
+
+---
+
+## 👤 User Profile
+
+Displays authenticated user information.
+
+Information includes:
+
+- Email
+- User ID
+- Email Verification Status
+
+![Profile](./screenshots/profile.png)
+
+---
+
+## ⚙️ Settings
+
+Application settings page displaying application information and user details.
+
+![Settings](./screenshots/settings.png)
+
+---
+
+# ⚙️ Installation Guide
+
+Clone the repository
+
+```bash
+git clone https://github.com/SatheeshKumar2006-sk/unified-qr-platform.git
+```
+
+Move into the project
+
+```bash
+cd unified-qr-platform
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+Open your browser
+
+```
+http://localhost:3000
+```
+
+---
+
+# 🌍 Environment Variables
+
+Create a file named
+
+```
+.env.local
+```
+
+Add the following variables
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+> Never commit your environment variables or secret keys to GitHub.
+
+---
+
+# 🗄️ Database Overview
+
+The application uses **Supabase PostgreSQL** as its primary cloud database.
+
+### Database Features
+
+- Cloud Hosted PostgreSQL
+- Secure Authentication
+- Row-Level Security (RLS)
+- Real-Time Capabilities
+- Fast Query Execution
+- Scalable Architecture
+
+### Main Tables
+
+| Table | Purpose |
+|--------|----------|
+| users | User Authentication |
+| profiles | User Information |
+| qr_codes | Stores Generated QR Codes |
+
+---
+
+# 🔌 API Overview
+
+The application communicates with Supabase APIs for authentication and database operations.
+
+### Authentication
+
+```
+POST /signup
+
+POST /login
+
+POST /logout
+```
+
+### QR Operations
+
+```
+Create QR
+
+Save QR
+
+Fetch QR List
+
+Delete QR
+```
+
+### User
+
+```
+Fetch Profile
+
+Update Profile
+```
+
+---
+
+# 🧪 Testing
+
+The application has been manually tested for the following scenarios.
+
+| Module | Status |
+|----------|--------|
+| User Registration | ✅ Passed |
+| User Login | ✅ Passed |
+| Dashboard | ✅ Passed |
+| QR Generation | ✅ Passed |
+| Save QR | ✅ Passed |
+| Download QR | ✅ Passed |
+| Delete QR | ✅ Passed |
+| User Profile | ✅ Passed |
+| Settings | ✅ Passed |
+| Responsive Design | ✅ Passed |
+
+---
+
+# 🔒 Security
+
+The application follows modern security best practices.
+
+Implemented security measures include:
+
+- Secure User Authentication
+- Protected Routes
+- Session Management
+- Environment Variables
+- Database Security using Supabase
+- Input Validation
+- Error Handling
+
+---
+
+# 🚀 Deployment
+
+The application has been successfully deployed using **Vercel**.
+
+### Live URL
+
+https://unified-qr-platform.vercel.app
+
+### Source Code
+
+https://github.com/SatheeshKumar2006-sk/unified-qr-platform
+
+---
+
+# 📊 Project Statistics
+
+| Item | Details |
+|-------|---------|
+| Project Type | Full Stack Web Application |
+| Framework | Next.js 16 |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Backend | Next.js API Routes |
+| Database | Supabase PostgreSQL |
+| Deployment | Vercel |
+| Version Control | GitHub |
+| Status | Production Ready |
+
+---
