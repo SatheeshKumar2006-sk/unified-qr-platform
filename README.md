@@ -584,3 +584,213 @@ https://github.com/SatheeshKumar2006-sk/unified-qr-platform
 | Status | Production Ready |
 
 ---
+# 📈 Development Phases
+
+The project was developed following a structured software development lifecycle consisting of five major phases.
+
+| Phase | Status |
+|--------|--------|
+| Phase 1 – Planning | ✅ Completed |
+| Phase 2 – Core Development | ✅ Completed |
+| Phase 3 – Advanced Features | ✅ Completed |
+| Phase 4 – Optimization | ✅ Completed |
+| Phase 5 – Deployment | ✅ Completed |
+
+---
+
+# ✅ Completed Phases
+
+The following milestones have been successfully completed:
+
+- Requirements Analysis
+- UI/UX Planning
+- Project Setup
+- GitHub Repository Setup
+- Database Design
+- User Authentication
+- Dashboard Development
+- QR Code Generation
+- QR Code Storage
+- QR CRUD Operations
+- Profile Management
+- Settings Module
+- Responsive UI
+- Manual Testing
+- GitHub Deployment
+- Vercel Deployment
+- README Documentation
+
+---
+
+# 🚀 Fully Working Features
+
+The following features are fully implemented and functional.
+
+| Feature | Status |
+|----------|--------|
+| User Registration | ✅ |
+| User Login | ✅ |
+| User Logout | ✅ |
+| Dashboard | ✅ |
+| QR Generation | ✅ |
+| Save QR | ✅ |
+| My QR Codes | ✅ |
+| Search QR Codes | ✅ |
+| Download QR | ✅ |
+| Delete QR | ✅ |
+| Profile Page | ✅ |
+| Settings Page | ✅ |
+| Responsive Design | ✅ |
+| Supabase Authentication | ✅ |
+| Vercel Deployment | ✅ |
+
+---
+
+# ⚠️ Partially Working Features
+
+The following features are designed for future enhancement.
+
+- Dynamic QR Redirection
+- QR Scan Analytics
+- Advanced QR Customization
+- Multi-Link QR Support
+- QR Expiration Rules
+
+---
+
+# 📌 Pending Features
+
+The following enterprise features are planned for future versions.
+
+- QR Analytics Dashboard
+- Password Protected QR Codes
+- Team Collaboration
+- Bulk QR Generation
+- QR Templates
+- Email Notifications
+- Scan History
+- QR Categories
+- Role-Based Access Control (RBAC)
+- Admin Dashboard
+- Audit Logs
+- REST API for External Applications
+
+---
+
+# 🔮 Future Improvements
+
+Future versions of the project will focus on scalability and enterprise features.
+
+- Dynamic QR Code Management
+- QR Scan Analytics
+- AI-powered QR Recommendations
+- Custom Branding
+- QR Expiration
+- QR Password Protection
+- Bulk Import & Export
+- REST API Integration
+- Cloud File Storage
+- Enterprise User Management
+- Multi-language Support
+- Dark Mode
+
+---
+
+# 📚 Learning Outcomes
+
+This project helped strengthen practical knowledge in:
+
+- Full Stack Web Development
+- Next.js 16
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+- Authentication & Authorization
+- REST API Development
+- CRUD Operations
+- Git & GitHub
+- Vercel Deployment
+- Responsive Web Design
+- Database Management
+- Software Development Lifecycle
+
+---
+
+# 🏆 Internship Information
+
+**Internship Program**
+
+NxtGenSec Development Internship 2026
+
+**Project Title**
+
+Unified QR Platform – Enterprise Digital Identity & Smart QR Management System
+
+**Engineering Specialization**
+
+Database & API Engineering
+
+---
+
+# 👨‍💻 Author
+
+## Satheesh Kumar
+
+Full Stack Developer
+
+### Technologies
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+- GitHub
+- Vercel
+
+GitHub Profile
+
+https://github.com/SatheeshKumar2006-sk
+
+Project Repository
+
+https://github.com/SatheeshKumar2006-sk/unified-qr-platform
+
+Live Application
+
+https://unified-qr-platform.vercel.app
+
+---
+
+# 🙏 Acknowledgements
+
+This project was developed as part of the **NxtGenSec Development Internship 2026**.
+
+Special thanks to the mentors, internship team, and the open-source community for providing the tools, documentation, and guidance that supported the successful completion of this project.
+
+---
+
+# 📄 License
+
+This project is developed for educational and internship purposes.
+
+Copyright © 2026 Satheesh Kumar. All Rights Reserved.
+
+---
+
+# ⭐ Support
+
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
+
+It helps support the project and encourages future development.
+
+---
+
+<p align="center">
+
+Made with ❤️ using Next.js, TypeScript, Tailwind CSS & Supabase
+
+</p>
+
